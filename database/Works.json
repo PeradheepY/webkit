@@ -1,0 +1,62 @@
+[
+  {
+    "title": "CineCompass",
+    "image": "/reference/work-1.png",
+    "url": "https://github.com/PeradheepY",
+    "color": {
+      "h": "30",
+      "s": "100%",
+      "l": "90%"
+    }
+  },
+  {
+    "title": "Gemini",
+    "image": "/reference/work-2.png",
+    "url":  "https://github.com/PeradheepY",
+    "color": {
+      "h": "0",
+      "s": "0%",
+      "l": "0%"
+    }
+  },
+  {
+    "title": "Portfolio",
+    "image": "/reference/work-3.png",
+    "url":  "https://github.com/PeradheepY",
+    "color": {
+      "h": "70",
+      "s": "100%",
+      "l": "50%"
+    }
+  },
+  {
+    "title": "G42",
+    "image": "/reference/work-4.png",
+    "url":  "https://github.com/PeradheepY",
+    "color": {
+      "h": "0",
+      "s": "0%",
+      "l": "100%"
+    }
+  },
+  {
+    "title": "Aadhana",
+    "image": "/reference/work-5.png",
+    "url":  "https://www.aadhanaa.com/",
+    "color": {
+      "h": "207",
+      "s": "18%",
+      "l": "24%"
+    }
+  },
+  {
+    "title": "SVA Complex",
+    "image": "/reference/work-6.png",
+    "url":  "https://svacomplex.lovable.app/",
+    "color": {
+      "h": "0",
+      "s": "0%",
+      "l": "0%"
+    }
+  }
+]

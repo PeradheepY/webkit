@@ -1,0 +1,24 @@
+[
+  {
+    "position": "Frontend Developer - Intern",
+    "company": "MViii Tech",
+    "duration": "November 2024 - January 2025",
+    "location": "Hybrid",
+    "color": {
+      "h": "160",
+      "s": "70%",
+      "l": "45%"
+    }
+  },
+  {
+    "position": "Full stack Developer",
+    "company": "Avi Game Studio",
+    "duration": "May 2024 - August 2024",
+    "location": "Remote",
+    "color": {
+      "h": "220",
+      "s": "80%",
+      "l": "55%"
+    }
+  }
+]

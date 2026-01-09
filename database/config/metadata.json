@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Personal",
+    "title": "Peradheep - Full Stack Developer",
+    "description": "I design and develop websites for small businesses and startups.",
+    "timeZone": "Asia/Kolkata",
+    "locale": "en-US"
+  },
+  "personal": {
+    "name": "Peradheep",
+    "surname": "Yuvaraj",
+    "role": "Full Stack Developer",
+    "email": "peradheep200617@outlook.com",
+    "phone": "+916385257430",
+    "city": "Coimbatore",
+    "state": "TN",
+    "country": "India",
+    "username": "",
+    "resumeURL": "https://drive.google.com/file/d/18ucQ6503nDXzSgKuqnbb7bg9vSh96WRc/view?usp=sharing"
+  },
+  "social": {
+    "twitter": "https://twitter.com/yasingencnet",
+    "instagram": "https://www.instagram.com/peradheepyuvaraj",
+    "linkedin": "https://www.linkedin.com/in/peradheep/",
+    "github": "https://github.com/PeradheepY"
+  },
+  "content": {
+    "verse": "Nothing Can Inspire you, More than your dreams"
+  }
+}

@@ -1,0 +1,24 @@
+[
+    {
+        "degree": "Master of Computer Application",
+        "institution": "Rathinam Technical Campus",
+        "duration": "2024 - 2026",
+        "location": "Coimbatore, Tamil Nadu",
+        "color": {
+            "h": "280",
+            "s": "70%",
+            "l": "50%"
+        }
+    },
+    {
+        "degree": "Bachelor of Science in Agriculture",
+        "institution": "Ramakrishna Mission Vivekananda University",
+        "duration": "2018 - 2022",
+        "location": "Coimbatore, Tamil Nadu",
+        "color": {
+            "h": "45",
+            "s": "80%",
+            "l": "50%"
+        }
+    }
+]
