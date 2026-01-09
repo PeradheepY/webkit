@@ -75,7 +75,7 @@ export default function Footer() {
 
                 <div className={styles.nav}>
                     <p className={styles.formIntro}>
-                        I'd love to hear from you! If you have any questions, comments, or feedback, please use the form below.
+                        I&apos;d love to hear from you! If you have any questions, comments, or feedback, please use the form below.
                     </p>
                     <form className={styles.contactForm} onSubmit={(e) => {
                         e.preventDefault();
